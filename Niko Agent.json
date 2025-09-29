@@ -1,0 +1,16 @@
+{
+  "name": "Niko Agent",
+  "nodes": [],
+  "pinData": {},
+  "connections": {},
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "99238606-8b4a-409f-85ac-6da6b34b3d97",
+  "meta": {
+    "instanceId": "166581c3e2de33a8aff3c39aaa04a5f47942658fa2cf7642b4353e504f5298c3"
+  },
+  "id": "nKMhlQb8nq3GniDa",
+  "tags": []
+}
